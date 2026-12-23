@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="./css/style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="web-body">
+        <div class="container">
+            <h2>Clinic & Appoinment Log</h2>
+            <p>Dashboard with the live docter availability</p>
+        </div>
+
+        <div class="pill-section">
+            <div class="row">
+                <div class="col-3">
+                    <div class="total-pill pill">
+                        <h4>Total</h4>
+                        <h1>6</h1>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="booked-pill pill">
+                        <h4>Booked</h4>
+                        <h1>3</h1>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="visited-pill pill">
+                        <h4>Visited</h4>
+                        <h1>2</h1>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="cancelled-pill pill">
+                        <h4>Cancelled</h4>
+                        <h1>1</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="doctor-section">
+            <h3>Available Doctors & Timings (click to filter)</h3>
+            <div class="doctor-buttons">
+                <button type="button" class="doctor-card">
+                    <div class="button-heading">
+                        <span class="doctor-name">Dr. Meera Joshi</span><span class="price-badge">₹500</span>
+                        <div class="btn-mid">
+                            <span class="doctor-specs">General Medicine</span><span class="doctor-room">Room 101</span>
+                        </div>
+                        <div class="btn-footer">
+                            <span><span class="dot"></span>09:00 AM – 01:00 PM</span><span>Mon-Sat</span>
+                        </div>
+                    </div>
+                </button>
+                <button type="button" class="doctor-card">
+                    <div class="button-heading">
+                        <span class="doctor-name">Dr. Rohan Nair</span><span class="price-badge">₹700</span>
+                        <div class="btn-mid">
+                            <span class="doctor-specs">Dermatologist</span><span class="doctor-room">Room 104</span>
+                        </div>
+                        <div class="btn-footer">
+                            <span><span class="dot"></span>10:00 AM – 02:30 PM</span><span>Mon-Fri</span>
+                        </div>
+                    </div>
+                </button>
+                <button type="button" class="doctor-card">
+                    <div class="button-heading">
+                        <span class="doctor-name">Dr. Anita Rao</span><span class="price-badge">₹800</span>
+                        <div class="btn-mid">
+                            <span class="doctor-specs">Orthopedics</span><span class="doctor-room">Room 202</span>
+                        </div>
+                        <div class="btn-footer">
+                            <span><span class="dot"></span>09:30 AM – 01:30 PM</span><span>Tue-Sat</span>
+                        </div>
+                    </div>
+                </button>
+                <button type="button" class="doctor-card">
+                    <div class="button-heading">
+                        <span class="doctor-name">Dr. Kabir Mehta</span><span class="price-badge">₹600</span>
+                        <div class="btn-mid">
+                            <span class="doctor-specs">Pediatrics</span><span class="doctor-room">Room 108</span>
+                        </div>
+                        <div class="btn-footer">
+                            <span><span class="dot"></span>04:00 PM – 07:30 PM</span><span>Mon-Sat</span>
+                        </div>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <div class="appointment-bar">
+            <select name="Statuses" class="status" id="Statuses">
+                <option value="All">All Status</option>
+                <option value="">Booked</option>
+                <option value="">Visited</option>
+                <option value="">Cancelled</option>
+            </select>
+            <button type="button" class="appointmentbtn" id="appointmentbtn">+ Add Appointment</button>
+        </div>
+    </div>
+
+    <div class="form-backdrop closeform" id="backdrop"></div>
+    <div class="appointment-form" id="appointment-form">
+        <div class="card">
+            <div class="card-header">
+                <h3>Add Appointment</h3>
+                <button type="button" class="closeform"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="card-body">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="name">Patient Name</label>
+                        <input class="formcontrol" type="text" name="name" id="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="age">Age</label>
+                        <input class="formcontrol" type="text" name="age" id="age" min="1" maxlength="2"
+                            inputmode="numeric" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contact">Phone No.</label>
+                        <input class="formcontrol" type="text" name="contact" id="contact" pattern="\d{10}"
+                            inputmode="numeric" maxlength="10" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="doctor">Doctor</label>
+                        <select class="formcontrol" name="doctor" id="doctor" required>
+                            <option value="Dr. Meera Joshi">Dr. Meera Joshi (General Medicine)</option>
+                            <option value="Dr. Rohan Nair">Dr. Rohan Nair (Dermatology)</option>
+                            <option value="Dr. Anita Rao">Dr. Anita Rao (Orthopedics)</option>
+                            <option value="Dr. Kabir Mehta">Dr. Kabir Mehta (Pediatrics)</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="date">Date</label>
+                        <input class="formcontrol" type="date" name="date" id="date" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="time">Time</label>
+                        <input class="formcontrol" type="text" name="time" id="time" required>
+                    </div>
+                    <div class="form-field field-full">
+                        <label for="status">Status</label>
+                        <select class="formcontrol" name="status" id="status" required>
+                            <option value="">Booked</option>
+                            <option value="">Visited</option>
+                            <option value="">Cancelled</option>
+                        </select>
+                    </div>
+                    <div class="form-field field-full">
+                        <label for="notes">Notes</label>
+                        <textarea name="notes" id="notes" rows="4" required></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button type="button" class="formcancelbtn closeform" id="CancelBtn">Cancel</button>
+                <button type="submit" class="appointmentbtn" id="Submitbtn">Submit</button>
+                <button type="button" class="appointmentbtn hide" id="Updatebtn">Update</button>
+            </div>
+        </div>
+    </div>
+    <section class="table-card">
+        <div class="table-scroll">
+            <table class="read-table">
+                <thead>
+                    <tr>
+                        <th>Patient No.</th>
+                        <th>Patient</th>
+                        <th>Doctor</th>
+                        <th>Date & Time</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="primary-cell">P-1</td>
+                        <td>
+                            <div class="primary-cell">Arnav Kulkarni</div>
+                            <div class="secondary-cell">32 yrs - 9042521455</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">Dr Meera Joshi</div>
+                            <div class="secondary-cell">General Medicine</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">2026-12-19</div>
+                            <div class="secondary-cell">10:00 AM</div>
+                        </td>
+                        <td>
+                            <span class="status-badge status-booked">Booked</span>
+                        </td>
+                        <td class="Actions">
+                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
+                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="primary-cell">P-1</td>
+                        <td>
+                            <div class="primary-cell">Arnav Kulkarni</div>
+                            <div class="secondary-cell">32 yrs - 9042521455</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">Dr Meera Joshi</div>
+                            <div class="secondary-cell">General Medicine</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">2026-12-19</div>
+                            <div class="secondary-cell">10:00 AM</div>
+                        </td>
+                        <td>
+                            <span class="status-badge status-booked">Booked</span>
+                        </td>
+                        <td class="Actions">
+                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
+                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="primary-cell">P-1</td>
+                        <td>
+                            <div class="primary-cell">Arnav Kulkarni</div>
+                            <div class="secondary-cell">32 yrs - 9042521455</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">Dr Meera Joshi</div>
+                            <div class="secondary-cell">General Medicine</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">2026-12-19</div>
+                            <div class="secondary-cell">10:00 AM</div>
+                        </td>
+                        <td>
+                            <span class="status-badge status-booked">Booked</span>
+                        </td>
+                        <td class="Actions">
+                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
+                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="primary-cell">P-1</td>
+                        <td>
+                            <div class="primary-cell">Arnav Kulkarni</div>
+                            <div class="secondary-cell">32 yrs - 9042521455</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">Dr Meera Joshi</div>
+                            <div class="secondary-cell">General Medicine</div>
+                        </td>
+                        <td>
+                            <div class="primary-cell">2026-12-19</div>
+                            <div class="secondary-cell">10:00 AM</div>
+                        </td>
+                        <td>
+                            <span class="status-badge status-booked">Booked</span>
+                        </td>
+                        <td class="Actions">
+                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
+                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <script src="https://kit.fontawesome.com/77c2891688.js" crossorigin="anonymous"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>

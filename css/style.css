@@ -1,0 +1,438 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #D1FAE5;
+}
+
+.container {
+    height: 100px;
+    min-width: 100vh;
+    margin: 20px 50px;
+    border-radius: 25px;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(135deg, #064E3B 0%, #16a34a 100%);
+
+}
+
+.container p {
+    font-size: small;
+    font-style: normal;
+}
+
+.container h2 {
+    font-weight: 100;
+}
+
+.pill {
+    box-sizing: border-box;
+    height: 100px;
+    width: 100%;
+    background-color: #ECFDF5;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.col-3 {
+    min-width: 0;
+}
+
+.pill h4,
+h1,
+section h3 {
+    color: #064e3b;
+}
+
+.pill h4 {
+    font-weight: 400;
+}
+
+.container,
+.pill-section,
+.doctor-section,
+.appointment-bar,
+.table-card {
+    width: 95%;
+    max-width: 1200px;
+    margin: 16px auto;
+}
+
+.doctor-card {
+    margin: 5px;
+    display: flex;
+    width: 100%;
+    height: 140px;
+    background-color: #ECFDF5;
+    border-radius: 20px;
+    padding: 25px;
+    margin-left: 0;
+    border: 1px solid #009849;
+    justify-content: center;
+}
+
+.doctor-card:is(:active, :focus) {
+    background-color: #a3ffd0;
+    box-shadow: 0 0 0 1px #064E3B;
+    border: 3px solid #059669;
+}
+
+.doctor-card:hover {
+    background-color: #a3ffd0;
+}
+
+.price-badge {
+    color: #065f46;
+    background: #a7f3d0;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 5px 10px;
+    margin-left: 15px;
+}
+
+.doctor-name {
+    color: #065f46;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.doctor-specs {
+    padding: 10px;
+    padding-left: 0px;
+}
+
+
+.doctor-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-mid {
+    margin: 12px 10px;
+    font-weight: 500;
+    font-size: 17px;
+    color: #0a9d74;
+}
+
+.doctor-room {
+    color: #065f46;
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #16a34a;
+    margin-inline-end: 4px;
+    vertical-align: middle;
+    margin-right: 0;
+}
+
+.btn-footer {
+    display: flex;
+    color: #065f46;
+    font-size: 17px;
+    font-weight: 600;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.btn-footer span {
+    margin-right: 10px;
+}
+
+.appointment-bar {
+    background-color: #ECFDF5;
+    border: 1px solid #009849;
+    min-height: auto;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #064E3B;
+}
+
+.status {
+    background-color: #ECFDF5;
+    border: 1px solid #009849;
+    height: 40px;
+    width: auto;
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.appointmentbtn {
+    background-color: #009849;
+    border: 1px solid #009849;
+    height: 40px;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 600;
+    font-family: inherit;
+}
+
+.appointmentbtn:is(:hover, :focus, :active) {
+    background-color: #006531;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.appointment-form {
+    background-color: #ECFDF5;
+    border: 1px solid #009849;
+    border-radius: 24px;
+    position: fixed;
+    width: 100%;
+    max-width: 460px;
+    left: 37%;
+    top: 20%;
+    box-shadow: 0 20px 40px rgba(6, 78, 59, 0.25);
+    padding: 18px 20px;
+    display: none;
+}
+
+.card-header button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: none;
+    background-color: #d0ffe9;
+    color: #16a34a;
+    margin: 0px 10px
+}
+
+.status:is(:hover, :focus, :active) {
+    border: 1px solid #005428;
+}
+
+.card-header button:is(:hover, :focus, :active) {
+    color: white;
+    background-color: #007b42;
+}
+
+.card {
+    text-align: right;
+}
+
+.card-header h3 {
+    display: inline-block;
+    text-align: left;
+    color: #065f46;
+}
+
+.card-body {
+    text-align: left;
+}
+
+
+.form-field {
+    /* display: inline-block;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    margin-top: 5px; */
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-field label {
+    display: block;
+    text-align: left;
+    margin-bottom: 2px;
+    font-size: 15px;
+    color: #065f46;
+    font-weight: 600;
+}
+
+.form-field input {
+    border-radius: 5px;
+    border: 1px solid #009849;
+    width: 100%;
+    color: #065f46;
+    padding: 8px 10px;
+}
+
+.form-field select {
+    border-radius: 5px;
+    border: 1px solid #009849;
+    width: 100%;
+    color: #065f46;
+    padding: 8px 10px;
+}
+
+.form-field textarea {
+    border-radius: 5px;
+    border: 1px solid #009849;
+    width: 100%;
+    color: #065f46;
+    padding: 8px 10px;
+}
+
+.field-full {
+    grid-column: 1 / -1;
+}
+
+option::before {
+    white-space: break-spaces;
+}
+
+.form-field input.status:is(:hover, :focus, :active) {
+    border: 1px solid #005428;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.appointmentbtn.hide {
+    display: none;
+}
+
+.formcancelbtn {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1px solid #6ee7b7;
+    padding: 8px 16px;
+    font-weight: 600;
+    font-size: 13px;
+    font-family: inherit;
+    border-radius: 50px;
+}
+
+.formcancelbtn:is(:hover, :focus, :active) {
+    background-color: #005428;
+    color: #fff;
+}
+
+.form-backdrop {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    left: 0;
+    top: 0;
+    display: none;
+}
+
+.appointment-form.active {
+    display: block;
+}
+
+.form-backdrop.active {
+    display: block;
+}
+
+.table-card {
+    border-radius: 20px;
+    border: 1px solid #6ee7b7;
+    overflow: hidden;
+}
+
+.read-table {
+    width: 100%;
+    min-width: 580px;
+    color: #065f46;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.read-table thead th {
+    background-color: #a7f3d0;
+    font-weight: 600;
+    text-align: start;
+    border-bottom: 1px solid #6ee7b7;
+    padding: 10px 10px;
+}
+
+.read-table tbody td {
+    padding: 9px 10px;
+    text-align: left;
+}
+
+.primary-cell {
+    font-weight: 700;
+}
+
+.secondary-cell {
+    font-weight: 400;
+}
+
+.status-badge {
+    background-color: red;
+    padding: 8px 12px;
+    border-radius: 25px;
+}
+
+.status-booked {
+    background-color: lightskyblue;
+    color: rgb(0, 55, 255);
+    font-weight: 600;
+}
+
+.EditBtn{
+    background-color: #a3ffd0;
+    color: #064E3B;
+    padding: 8px 12px;
+    border-radius: 25px;
+    font-size: 15px;
+    border: 1px solid #005428;
+    margin-right: 10px;
+}
+
+.RemoveBtn{
+    background-color: #fce7f3;
+    color: #be185d;
+    padding: 8px 12px;
+    border-radius: 25px;
+    font-size: 15px;
+    border: 1px solid #f9a8d4;
+    margin-right: 10px;
+}
+
+.EditBtn:is(:hover,:focus,:active){
+    background-color: #007b42;
+    color: #fff;
+}
+
+.RemoveBtn:is(:hover,:focus,:active){
+    background-color: #bb006a;
+    color: #fff;
+}
+
+.read-table tbody tr{
+    margin: 20px 0px;
+    border-bottom: 1px solid #6ee7b7;
+    padding: 10px 0px;
+}
