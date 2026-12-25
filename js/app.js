@@ -139,6 +139,28 @@ function readAppointment(arr) {
     appointmentContainer.innerHTML = result;
 }
 
+//Delete functionality by JDP
+function onDelete(ele) {
+    Swal.fire({
+        title: "Are you sure",
+        text: "Do you want to delete appointment?",
+        icon: "warning",
+        showCancelButton: true,
+        confirmButtonText: "Yes, delete",
+        cancelButtonText: "Cancel"
+    }).then((result) => {
+        if (result.isConfirmed) {
+            let removeId = ele.closest('tr').id
+            let removeIndex = appointmentArr.findIndex((ele) => ele.patientId == removeId)
+            appointmentArr.splice(removeIndex, 1)
+            localStorage.setItem('store_Key', JSON.stringify(appointmentArr))
+            ele.closest('tr').remove()
+        }
+    })
+}
+
+
+
 // SAVE INITIAL DATA
 saveLocal();
 
