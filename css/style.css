@@ -390,15 +390,25 @@ option::before {
 }
 
 .status-badge {
-    background-color: red;
+    display: inline-block;
     padding: 8px 12px;
     border-radius: 25px;
+    font-weight: 600;
 }
 
 .status-booked {
-    background-color: lightskyblue;
-    color: rgb(0, 55, 255);
-    font-weight: 600;
+    background-color: #a7f3d0;
+    color: #065f46;
+}
+
+.status-visited {
+    background-color: #bfdbfe;
+    color: #1e40af;
+}
+
+.status-cancelled {
+    background-color: #fecaca;
+    color: #991b1b;
 }
 
 .EditBtn{

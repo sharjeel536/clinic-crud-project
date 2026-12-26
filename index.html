@@ -107,7 +107,7 @@
     </div>
 
     <div class="form-backdrop closeform" id="backdrop"></div>
-    <div class="appointment-form" id="appointment-form">
+    <form class="appointment-form" id="appointment-form">
         <div class="card">
             <div class="card-header">
                 <h3>Add Appointment</h3>
@@ -149,10 +149,10 @@
                     <div class="form-field field-full">
                         <label for="status">Status</label>
                         <select class="formcontrol" name="status" id="status" required>
-                            <option value="">Booked</option>
-                            <option value="">Visited</option>
-                            <option value="">Cancelled</option>
-                        </select>
+                        <option value="Booked">Booked</option>
+                        <option value="Visited">Visited</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
                     </div>
                     <div class="form-field field-full">
                         <label for="notes">Notes</label>
@@ -166,7 +166,7 @@
                 <button type="button" class="appointmentbtn hide" id="Updatebtn">Update</button>
             </div>
         </div>
-    </div>
+    </form>
     <section class="table-card">
         <div class="table-scroll">
             <table class="read-table">
@@ -180,8 +180,8 @@
                         <th>Actions</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
+                <tbody  id="appointmentBody">
+                    <!-- <tr>
                         <td class="primary-cell">P-1</td>
                         <td>
                             <div class="primary-cell">Arnav Kulkarni</div>
@@ -268,7 +268,7 @@
                             <button type="button" class="EditBtn" id="EditBtn">Edit</button>
                             <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
                         </td>
-                    </tr>
+                    </tr> -->
                 </tbody>
             </table>
         </div>
