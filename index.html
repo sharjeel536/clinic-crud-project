@@ -107,7 +107,7 @@
     </div>
 
     <div class="form-backdrop closeform" id="backdrop"></div>
-    <div class="appointment-form" id="appointment-form">
+    <form class="appointment-form" id="appointment-form">
         <div class="card">
             <div class="card-header">
                 <h3>Add Appointment</h3>
@@ -144,14 +144,14 @@
                     </div>
                     <div class="form-field">
                         <label for="time">Time</label>
-                        <input class="formcontrol" type="text" name="time" id="time" required>
+                        <input class="formcontrol" type="time" name="time" id="time" required>
                     </div>
                     <div class="form-field field-full">
                         <label for="status">Status</label>
                         <select class="formcontrol" name="status" id="status" required>
-                            <option value="">Booked</option>
-                            <option value="">Visited</option>
-                            <option value="">Cancelled</option>
+                            <option value="Booked">Booked</option>
+                            <option value="Visited">Visited</option>
+                            <option value="Cancelled">Cancelled</option>
                         </select>
                     </div>
                     <div class="form-field field-full">
@@ -166,7 +166,7 @@
                 <button type="button" class="appointmentbtn hide" id="Updatebtn">Update</button>
             </div>
         </div>
-    </div>
+    </form>
     <section class="table-card">
         <div class="table-scroll">
             <table class="read-table">
@@ -180,95 +180,7 @@
                         <th>Actions</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td class="primary-cell">P-1</td>
-                        <td>
-                            <div class="primary-cell">Arnav Kulkarni</div>
-                            <div class="secondary-cell">32 yrs - 9042521455</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">Dr Meera Joshi</div>
-                            <div class="secondary-cell">General Medicine</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">2026-12-19</div>
-                            <div class="secondary-cell">10:00 AM</div>
-                        </td>
-                        <td>
-                            <span class="status-badge status-booked">Booked</span>
-                        </td>
-                        <td class="Actions">
-                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
-                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="primary-cell">P-1</td>
-                        <td>
-                            <div class="primary-cell">Arnav Kulkarni</div>
-                            <div class="secondary-cell">32 yrs - 9042521455</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">Dr Meera Joshi</div>
-                            <div class="secondary-cell">General Medicine</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">2026-12-19</div>
-                            <div class="secondary-cell">10:00 AM</div>
-                        </td>
-                        <td>
-                            <span class="status-badge status-booked">Booked</span>
-                        </td>
-                        <td class="Actions">
-                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
-                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="primary-cell">P-1</td>
-                        <td>
-                            <div class="primary-cell">Arnav Kulkarni</div>
-                            <div class="secondary-cell">32 yrs - 9042521455</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">Dr Meera Joshi</div>
-                            <div class="secondary-cell">General Medicine</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">2026-12-19</div>
-                            <div class="secondary-cell">10:00 AM</div>
-                        </td>
-                        <td>
-                            <span class="status-badge status-booked">Booked</span>
-                        </td>
-                        <td class="Actions">
-                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
-                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="primary-cell">P-1</td>
-                        <td>
-                            <div class="primary-cell">Arnav Kulkarni</div>
-                            <div class="secondary-cell">32 yrs - 9042521455</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">Dr Meera Joshi</div>
-                            <div class="secondary-cell">General Medicine</div>
-                        </td>
-                        <td>
-                            <div class="primary-cell">2026-12-19</div>
-                            <div class="secondary-cell">10:00 AM</div>
-                        </td>
-                        <td>
-                            <span class="status-badge status-booked">Booked</span>
-                        </td>
-                        <td class="Actions">
-                            <button type="button" class="EditBtn" id="EditBtn">Edit</button>
-                            <button type="button" class="RemoveBtn" id="RemoveBtn">Remove</button>
-                        </td>
-                    </tr>
+                <tbody id="appointmentcontainer">
                 </tbody>
             </table>
         </div>

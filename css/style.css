@@ -37,6 +37,7 @@ body {
     display: inline-block;
     padding: 20px;
     border-radius: 25px;
+    border: 1px solid #009849;
 }
 
 .row {
@@ -390,7 +391,6 @@ option::before {
 }
 
 .status-badge {
-    background-color: red;
     padding: 8px 12px;
     border-radius: 25px;
 }
@@ -399,6 +399,21 @@ option::before {
     background-color: lightskyblue;
     color: rgb(0, 55, 255);
     font-weight: 600;
+    border: 1px solid rgb(0, 55, 255);
+}
+
+.status-visited {
+    background-color: rgb(255, 239, 179);
+    color: rgb(130, 91, 0);
+    font-weight: 600;
+    border: 1px solid rgb(130, 91, 0);
+}
+
+.status-cancelled {
+    background-color: rgb(255, 187, 187);
+    color: rgb(131, 39, 39);
+    font-weight: 600;
+    border: 1px solid rgb(131, 39, 39);
 }
 
 .EditBtn{
@@ -435,4 +450,8 @@ option::before {
     margin: 20px 0px;
     border-bottom: 1px solid #6ee7b7;
     padding: 10px 0px;
+}
+
+.all.hide{
+    display: none;
 }
