@@ -46,9 +46,12 @@
         </div>
 
         <section class="doctor-section">
-            <h3>Available Doctors & Timings (click to filter)</h3>
+            <div class="doctor-button-heading">
+                <h3>Available Doctors & Timings (click to filter)</h3>
+                <button type="button" id="clearfilter" class="clearbtn">Clear Filter</button>
+            </div>
             <div class="doctor-buttons">
-                <button type="button" class="doctor-card">
+                <button type="button" class="doctor-card Meera-Joshi">
                     <div class="button-heading">
                         <span class="doctor-name">Dr. Meera Joshi</span><span class="price-badge">₹500</span>
                         <div class="btn-mid">
@@ -59,7 +62,7 @@
                         </div>
                     </div>
                 </button>
-                <button type="button" class="doctor-card">
+                <button type="button" class="doctor-card Rohan-Nair">
                     <div class="button-heading">
                         <span class="doctor-name">Dr. Rohan Nair</span><span class="price-badge">₹700</span>
                         <div class="btn-mid">
@@ -70,7 +73,7 @@
                         </div>
                     </div>
                 </button>
-                <button type="button" class="doctor-card">
+                <button type="button" class="doctor-card Anita-Rao">
                     <div class="button-heading">
                         <span class="doctor-name">Dr. Anita Rao</span><span class="price-badge">₹800</span>
                         <div class="btn-mid">
@@ -81,7 +84,7 @@
                         </div>
                     </div>
                 </button>
-                <button type="button" class="doctor-card">
+                <button type="button" class="doctor-card Kabir-Mehta">
                     <div class="button-heading">
                         <span class="doctor-name">Dr. Kabir Mehta</span><span class="price-badge">₹600</span>
                         <div class="btn-mid">
@@ -98,9 +101,9 @@
         <div class="appointment-bar">
             <select name="Statuses" class="status" id="Statuses">
                 <option value="All">All Status</option>
-                <option value="">Booked</option>
-                <option value="">Visited</option>
-                <option value="">Cancelled</option>
+                <option value="Booked">Booked</option>
+                <option value="Visited">Visited</option>
+                <option value="Cancelled">Cancelled</option>
             </select>
             <button type="button" class="appointmentbtn" id="appointmentbtn">+ Add Appointment</button>
         </div>

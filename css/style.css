@@ -69,6 +69,33 @@ section h3 {
     margin: 16px auto;
 }
 
+.doctor-button-heading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.clearbtn {
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: #ECFDF5;
+    border: 1px solid #009849;
+    color: #064E3B;
+    font-size: 15px;
+    font-weight: 600;
+    display: none;
+}
+
+.clearbtn:hover {
+    background-color: #a3ffd0;
+    border: 1px solid #009849;
+}
+
+.clearbtn.active{
+    background-color: #a3ffd0;
+    box-shadow: 0 0 0 1px #064E3B;
+    border: 2px solid #059669;
+}
+
 .doctor-card {
     margin: 5px;
     display: flex;
@@ -82,7 +109,7 @@ section h3 {
     justify-content: center;
 }
 
-.doctor-card:is(:active, :focus) {
+.doctor-card.active {
     background-color: #a3ffd0;
     box-shadow: 0 0 0 1px #064E3B;
     border: 3px solid #059669;
@@ -401,7 +428,7 @@ option::before {
     font-weight: 600;
 }
 
-.EditBtn{
+.EditBtn {
     background-color: #a3ffd0;
     color: #064E3B;
     padding: 8px 12px;
@@ -411,7 +438,7 @@ option::before {
     margin-right: 10px;
 }
 
-.RemoveBtn{
+.RemoveBtn {
     background-color: #fce7f3;
     color: #be185d;
     padding: 8px 12px;
@@ -421,17 +448,17 @@ option::before {
     margin-right: 10px;
 }
 
-.EditBtn:is(:hover,:focus,:active){
+.EditBtn:is(:hover, :focus, :active) {
     background-color: #007b42;
     color: #fff;
 }
 
-.RemoveBtn:is(:hover,:focus,:active){
+.RemoveBtn:is(:hover, :focus, :active) {
     background-color: #bb006a;
     color: #fff;
 }
 
-.read-table tbody tr{
+.read-table tbody tr {
     margin: 20px 0px;
     border-bottom: 1px solid #6ee7b7;
     padding: 10px 0px;
